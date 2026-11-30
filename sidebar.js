@@ -27,6 +27,7 @@ document.getElementById("sidebar").innerHTML = `<details><summary>master-interns
         <div><a target="viewer" href="#/plots/master-internship/w21/super-ad">super-ad</a></div>
     </details>
     <details><summary>w39</summary>
+        <div><a target="viewer" href="#/plots/master-internship/w39/3d-fit-delta">3d-fit-delta</a></div>
         <div><a target="viewer" href="#/plots/master-internship/w39/3d-fit">3d-fit</a></div>
     </details>
 </details>
